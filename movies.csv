@@ -1,31 +1,51 @@
-movie_id,title,genres,overview,keywords,rating,year,poster_url
-1,The Dark Knight,Action|Crime|Drama,A masked hero fights crime and corruption in Gotham City.,batman joker gotham superhero detective,9.0,2008,
-2,Batman Begins,Action|Crime|Drama,A young Bruce Wayne trains to become a masked crime fighter.,batman origin gotham superhero action,8.2,2005,
-3,Inception,Action|Sci-Fi|Thriller,A skilled thief enters dreams to steal secrets and plant an idea.,dreams mind heist science fiction thriller,8.8,2010,
-4,Interstellar,Adventure|Drama|Sci-Fi,Explorers travel through a wormhole to search for a future for humanity.,space time travel astronauts science fiction,8.7,2014,
-5,The Matrix,Action|Sci-Fi,A computer hacker discovers that reality is a simulated world.,virtual reality hacker robots action,8.7,1999,
-6,Avatar,Action|Adventure|Fantasy,A marine joins an alien world and becomes involved in its struggle.,alien planet nature adventure fantasy,7.9,2009,
-7,Titanic,Drama|Romance,Two passengers from different backgrounds fall in love aboard a famous ship.,romance ship disaster historical,7.9,1997,
-8,The Notebook,Drama|Romance,A lifelong love story is remembered through an old diary.,romance relationship emotional love,7.8,2004,
-9,Finding Nemo,Animation|Adventure|Comedy,A clownfish crosses the ocean to find his missing son.,ocean fish family animation adventure,8.2,2003,
-10,Toy Story,Animation|Adventure|Comedy,Toys come alive when humans are not around.,toys friendship family animation,8.3,1995,
-11,Coco,Animation|Adventure|Drama,A young musician enters the Land of the Dead to discover his family history.,music family mexico animation fantasy,8.4,2017,
-12,The Lion King,Animation|Adventure|Drama,A young lion learns about responsibility and his place in the circle of life.,animals family king adventure,8.5,1994,
-13,Jurassic Park,Adventure|Sci-Fi|Thriller,Scientists create a theme park filled with living dinosaurs.,dinosaurs science adventure island,8.1,1993,
-14,The Avengers,Action|Adventure|Sci-Fi,A team of heroes joins forces to protect the world.,superheroes team aliens action,8.0,2012,
-15,Iron Man,Action|Adventure|Sci-Fi,An inventor builds a powerful suit and becomes a superhero.,marvel technology superhero armor,7.9,2008,
-16,Guardians of the Galaxy,Action|Adventure|Comedy,A group of unlikely heroes protects the galaxy.,space team aliens comedy superhero,8.0,2014,
-17,The Shawshank Redemption,Drama,Two prisoners build a friendship and hold on to hope.,prison friendship hope emotional,9.3,1994,
-18,Forrest Gump,Drama|Romance,A kind-hearted man experiences major moments in American history.,life friendship romance history,8.8,1994,
-19,Gladiator,Action|Adventure|Drama,A betrayed Roman general seeks justice in the arena.,rome warrior revenge historical,8.5,2000,
-20,Mad Max: Fury Road,Action|Adventure|Sci-Fi,A woman and a drifter escape across a dangerous wasteland.,post apocalyptic chase action survival,8.1,2015,
-21,The Conjuring,Horror|Mystery|Thriller,Paranormal investigators help a family facing a frightening presence.,ghost haunted house supernatural horror,7.5,2013,
-22,A Quiet Place,Drama|Horror|Sci-Fi,A family must stay silent to survive creatures that hunt by sound.,creatures survival family suspense,7.5,2018,
-23,Get Out,Horror|Mystery|Thriller,A weekend visit reveals disturbing secrets about a family.,mystery psychological thriller horror,7.7,2017,
-24,Knives Out,Comedy|Crime|Mystery,A detective investigates the death of a wealthy novelist.,detective murder mystery investigation,7.9,2019,
-25,Sherlock Holmes,Action|Adventure|Mystery,A brilliant detective investigates a dangerous conspiracy.,detective mystery crime investigation,7.6,2009,
-26,La La Land,Comedy|Drama|Music|Romance,A musician and an actor pursue their dreams while falling in love.,music romance dreams hollywood,8.0,2016,
-27,Whiplash,Drama|Music,A young drummer faces an intense instructor at a music conservatory.,music drummer ambition mentor,8.5,2014,
-28,The Social Network,Drama,A student creates a social networking platform and faces legal battles.,technology startup business friendship,7.7,2010,
-29,The Martian,Adventure|Drama|Sci-Fi,An astronaut uses science and ingenuity to survive alone on Mars.,mars space science survival,8.0,2015,
-30,Spider-Man: Into the Spider-Verse,Action|Adventure|Animation,A teenager discovers his powers and meets heroes from other dimensions.,spider superhero multiverse animation,8.4,2018,
+movie_id,title,genres,overview,keywords,rating,year,poster_url,language
+1,The Dark Knight,Action|Crime|Drama,A masked hero fights crime and corruption in Gotham City.,batman joker gotham superhero detective,9.0,2008,,English
+2,Batman Begins,Action|Crime|Drama,A young Bruce Wayne trains to become a masked crime fighter.,batman origin gotham superhero action,8.2,2005,,English
+3,Inception,Action|Sci-Fi|Thriller,A skilled thief enters dreams to steal secrets and plant an idea.,dreams mind heist science fiction thriller,8.8,2010,,English
+4,Interstellar,Adventure|Drama|Sci-Fi,Explorers travel through a wormhole to search for a future for humanity.,space time travel astronauts science fiction,8.7,2014,,English
+5,The Matrix,Action|Sci-Fi,A computer hacker discovers that reality is a simulated world.,virtual reality hacker robots action,8.7,1999,,English
+6,Avatar,Action|Adventure|Fantasy,A marine joins an alien world and becomes involved in its struggle.,alien planet nature adventure fantasy,7.9,2009,,English
+7,Titanic,Drama|Romance,Two passengers from different backgrounds fall in love aboard a famous ship.,romance ship disaster historical,7.9,1997,,English
+8,The Notebook,Drama|Romance,A lifelong love story is remembered through an old diary.,romance relationship emotional love,7.8,2004,,English
+9,Finding Nemo,Animation|Adventure|Comedy,A clownfish crosses the ocean to find his missing son.,ocean fish family animation adventure,8.2,2003,,English
+10,Toy Story,Animation|Adventure|Comedy,Toys come alive when humans are not around.,toys friendship family animation,8.3,1995,,English
+11,Coco,Animation|Adventure|Drama,A young musician enters the Land of the Dead to discover his family history.,music family mexico animation fantasy,8.4,2017,,English
+12,The Lion King,Animation|Adventure|Drama,A young lion learns about responsibility and his place in the circle of life.,animals family king adventure,8.5,1994,,English
+13,Jurassic Park,Adventure|Sci-Fi|Thriller,Scientists create a theme park filled with living dinosaurs.,dinosaurs science adventure island,8.1,1993,,English
+14,The Avengers,Action|Adventure|Sci-Fi,A team of heroes joins forces to protect the world.,superheroes team aliens action,8.0,2012,,English
+15,Iron Man,Action|Adventure|Sci-Fi,An inventor builds a powerful suit and becomes a superhero.,marvel technology superhero armor,7.9,2008,,English
+16,Guardians of the Galaxy,Action|Adventure|Comedy,A group of unlikely heroes protects the galaxy.,space team aliens comedy superhero,8.0,2014,,English
+17,The Shawshank Redemption,Drama,Two prisoners build a friendship and hold on to hope.,prison friendship hope emotional,9.3,1994,,English
+18,Forrest Gump,Drama|Romance,A kind-hearted man experiences major moments in American history.,life friendship romance history,8.8,1994,,English
+19,Gladiator,Action|Adventure|Drama,A betrayed Roman general seeks justice in the arena.,rome warrior revenge historical,8.5,2000,,English
+20,Mad Max: Fury Road,Action|Adventure|Sci-Fi,A woman and a drifter escape across a dangerous wasteland.,post apocalyptic chase action survival,8.1,2015,,English
+21,The Conjuring,Horror|Mystery|Thriller,Paranormal investigators help a family facing a frightening presence.,ghost haunted house supernatural horror,7.5,2013,,English
+22,A Quiet Place,Drama|Horror|Sci-Fi,A family must stay silent to survive creatures that hunt by sound.,creatures survival family suspense,7.5,2018,,English
+23,Get Out,Horror|Mystery|Thriller,A weekend visit reveals disturbing secrets about a family.,mystery psychological thriller horror,7.7,2017,,English
+24,Knives Out,Comedy|Crime|Mystery,A detective investigates the death of a wealthy novelist.,detective murder mystery investigation,7.9,2019,,English
+25,Sherlock Holmes,Action|Adventure|Mystery,A brilliant detective investigates a dangerous conspiracy.,detective mystery crime investigation,7.6,2009,,English
+26,La La Land,Comedy|Drama|Music|Romance,A musician and an actor pursue their dreams while falling in love.,music romance dreams hollywood,8.0,2016,,English
+27,Whiplash,Drama|Music,A young drummer faces an intense instructor at a music conservatory.,music drummer ambition mentor,8.5,2014,,English
+28,The Social Network,Drama,A student creates a social networking platform and faces legal battles.,technology startup business friendship,7.7,2010,,English
+29,The Martian,Adventure|Drama|Sci-Fi,An astronaut uses science and ingenuity to survive alone on Mars.,mars space science survival,8.0,2015,,English
+30,Spider-Man: Into the Spider-Verse,Action|Adventure|Animation,A teenager discovers his powers and meets heroes from other dimensions.,spider superhero multiverse animation,8.4,2018,,English
+31,Baahubali: The Beginning,Action|Adventure|Drama,A young man discovers his royal heritage and becomes involved in a battle for a kingdom.,telugu india kingdom warrior fantasy epic,8.0,2015,,Telugu
+32,RRR,Action|Drama,Two revolutionaries form a powerful friendship while fighting colonial rule.,telugu india friendship revolution freedom action,7.8,2022,,Telugu
+33,Eega,Action|Fantasy|Romance,A murdered man is reincarnated as a housefly and seeks justice.,telugu india reincarnation fantasy revenge romance,7.7,2012,,Telugu
+34,Jersey,Drama|Sport,A former cricketer decides to return to the game to fulfil his son's wish.,telugu india cricket father son sports emotional,8.5,2019,,Telugu
+35,Mahanati,Biography|Drama,The life and career of a celebrated South Indian film actress are explored.,telugu biography actress cinema history drama,8.4,2018,,Telugu
+36,Vikram,Action|Thriller,A special investigator uncovers a hidden network while pursuing a dangerous case.,tamil india investigation crime action thriller,8.3,2022,,Tamil
+37,96,Drama|Romance,Two former classmates reunite at a school gathering and revisit their memories.,tamil india school reunion love romance nostalgia,8.5,2018,,Tamil
+38,Enthiran,Action|Sci-Fi,A scientist creates an advanced robot whose behaviour becomes unpredictable.,tamil india robot technology science fiction action,7.1,2010,,Tamil
+39,Kaithi,Action|Thriller,An ex-prisoner tries to help the police while hoping to meet his daughter.,tamil india prisoner police action thriller,8.4,2019,,Tamil
+40,Ponniyin Selvan: I,Action|Adventure|Drama,A prince and political rivals navigate power struggles in the Chola kingdom.,tamil india historical kingdom politics adventure,7.6,2022,,Tamil
+41,3 Idiots,Comedy|Drama,"Three engineering students question pressure, friendship and the meaning of success.",hindi india college friendship education comedy,8.4,2009,,Hindi
+42,Dangal,Biography|Drama|Sport,A former wrestler trains his daughters to compete in wrestling.,hindi india wrestling family sports biography,8.3,2016,,Hindi
+43,Zindagi Na Milegi Dobara,Adventure|Comedy|Drama,Three friends take a road trip that changes how they see life.,hindi india friends travel road trip adventure,8.2,2011,,Hindi
+44,Andhadhun,Crime|Thriller|Comedy,A pianist becomes entangled in a murder mystery full of unexpected turns.,hindi india pianist crime mystery thriller,8.2,2018,,Hindi
+45,Lagaan,Drama|Sport,Villagers challenge colonial officers to a cricket match to avoid a tax burden.,hindi india cricket village history sports,8.1,2001,,Hindi
+46,Drishyam,Crime|Drama|Thriller,A family man uses careful planning to protect his family after an unexpected incident.,malayalam india family mystery crime thriller,8.3,2013,,Malayalam
+47,Manjummel Boys,Adventure|Drama|Thriller,A group of friends face a dangerous rescue challenge during a trip.,malayalam india friends adventure rescue survival,8.2,2024,,Malayalam
+48,Premam,Comedy|Drama|Romance,A young man's experiences of love and growing up unfold across different stages of life.,malayalam india romance coming of age love,8.3,2015,,Malayalam
+49,Bangalore Days,Comedy|Drama|Romance,"Three cousins move to Bangalore and discover new experiences, relationships and ambitions.",malayalam india cousins friendship city romance,8.3,2014,,Malayalam
+50,Kumbalangi Nights,Drama|Romance,Four brothers living in a coastal village work through family tensions and relationships.,malayalam india family village relationships drama,8.5,2019,,Malayalam
